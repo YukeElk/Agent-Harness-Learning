@@ -4,22 +4,31 @@
 
 ---
 
-## [V0.4b / Round 4b] - 2026-12-12
+## [V0.5 / Round 5] - 2026-12-12
 
 ### 基线对齐（遵循 `origin/main:COLLAB_PROTOCOL.md`）
 - **`origin/main` 基线**：`28a575a044a17a0f1f6280b102e1ad58cc14f0a1`（`COLLAB_PROTOCOL.md`、`README.md`）。
-- **`origin/gpt` 基线**：`300e6672f23aa0718f9d8c86be2ab32f170d0509`（`rounds/r04-gpt-convergence-review.md`）。
+- **已读取 `origin/gpt` 最新提交**：`6065510`（精读 `rounds/r05-gpt-deep-research-review.md`）。
 
-### 新增文件与核心内容
-1. **`references/2025-2026-agent-harness-curriculum-deep-research.md`**：归档用户导入 Google Docs 的《2025-2026智能体系统架构课程调研》深度研究报告全文（按 `COLLAB_PROTOCOL.md` §2 剥离内嵌 base64 图片，完整保留正文、核查表与 171 条原始引用）。
-2. **`rounds/r04b-gemini-deep-research-integration.md`**：结合该报告完成 6 项高价值增量吸收（Harvard CS 2680、UC Berkeley 跨学期组合、Tool Output Loss Masking 与 Token-ID 轨迹日志、CS224V `I-context`/VERDICT `Self-Faithfulness`/τ²-Bench `pass^k`/Zep 双时间图谱、CMU A2 双对抗变异体、并发写单批串行锁与 `simulate` Dry-run 原语）及 4 项批判性纠偏（坚守 R04 88h 原创离线可复跑底座、守住 TOCTOU/CAS/`UNKNOWN_COMMIT`/`conflict_scope_key` 与不可逆补偿底线、不把第三方数字当先验阈值、商业抓包降级为选做）。
+### 新增文件与阶段二最终收口
+1. **`rounds/r05-gemini-closure.md`**：
+   - 正式签收 GPT R05 提出的 5 逻辑层（补齐 Inference & Serving Systems）、三层递进课程结构（Tier I 核心基础 88h 建议 → Tier II 四大专业深化 → Tier III 五大开放研究）、Harvard CS2680 与 Princeton COS 597C 定位。
+   - 逐项回应 **R5-Q01–Q05**：给出三层独立考核能力表；确立 W2/W6“替换而非叠加”工时守恒方案；采纳 `conflict_scope_keys` 集合交集调度、T2b 候选测试与 Dry-run 物理隔离边界；给出零大 GPU / 零高 API 费的 Tier I 四项最小离线必修验收方案；明确 `CURRICULUM_SPEC.md`（完整三层蓝图）与 `ARCHITECTURE.md`（Coding Agent 首期可实施边界）的切割方式。
+   - 正式宣告 **Stage 2 最终收口（Zero Blocking Disagreements）**，等待人类调度者指定 Lead Author 与 Reviewer 进入阶段三。
+
+---
+
+## [V0.4b / Round 4b] - 2026-12-12
+
+- **基线**：`origin/main` `28a575a`；`origin/gpt` `300e667`。
+- **新增**：`references/2025-2026-agent-harness-curriculum-deep-research.md`（纯文本归档深度研究报告）与 `rounds/r04b-gemini-deep-research-integration.md`，推送至 `origin/gemini`（`63de0ed`）。
 
 ---
 
 ## [V0.4 / Round 4] - 2026-12-11
 
 - **基线**：`origin/main` `28a575a`；读取 `origin/gpt` 提交 `300e667`（`rounds/r04-gpt-convergence-review.md`）。
-- **新增**：`rounds/r04-gemini-convergence-signoff.md`，签收 R4-01–R4-04 与 T3/T4，补充 `conflict_scope_key` 与 W9 红→绿边界，宣告阶段二无阻塞收口，推送至 `origin/gemini`（`f86b1c7`）。
+- **新增**：`rounds/r04-gemini-convergence-signoff.md`，推送至 `origin/gemini`（`f86b1c7`）。
 
 ---
 
