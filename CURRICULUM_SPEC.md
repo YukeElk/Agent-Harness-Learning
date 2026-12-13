@@ -182,6 +182,7 @@ A 的薄基线允许访问同一证据并重扫原文，不能专门禁止正确
 6. 反例与边界：说明何时无需机制、何时无法提供保证、潜在副作用。
 7. 自测：解释题、预测题、排障/设计题；课程核心不是照抄代码。
 8. 一手来源：精确节/页/版本或 commit、公开状态和许可；扩展阅读与必修切片分开。
+9. 公开课视频巩固（用户要求）：本章完整中文正文之后提供核验过的对应课程录像与观看重点、自测问题；无确认录像则标明并附讲义/论文。细则及入口见 §9.1。
 
 必要概念图采用纯文本/Mermaid 或后续批准的 HTML 原型，不提交二进制媒体。模型原理要求图解与概念性算例；代码练习不得取代正文。课程不需要提供未经许可的他校课件副本。实现说明要明确哪些代码由 starter 提供、哪些必须由学习者补齐、哪些是参考解答，禁止把所有答案写进 starter 后仅让学员运行。
 
@@ -319,6 +320,37 @@ A 的薄基线允许访问同一证据并重扫原文，不能专门禁止正确
 
 深度报告归档（研究阶段的材料，不复制到定稿主干）：https://github.com/YukeElk/Agent-Harness-Learning/blob/63de0edd811d8b99b3dfd90d4bc762ca56ec3079/references/2025-2026-agent-harness-curriculum-deep-research.md 。每章补齐精确页码、讲义/代码版本与数据来源，尤其 CS224V 上下文退化、规则保留及缓存费用等量化案例；本规格不复述未逐项验证的倍率、测试项数量或费用承诺。
 
+## 9.1 教材首读 → 公开课录像巩固（用户明确要求，适用 Tier I–III）
+
+**学习顺序：先读本课程自主编写的完整中文正文，再观看与本章内容对应的名校公开课录像进行巩固，最后完成实验和自测。** 录像是知识巩固和原始授课视角的补充，不代替教材正文，不要求先看完上游课程才理解本课。研究型章节可先读完中文原理讲解，再看相应研讨课录像（若确有公开版本）并精读原论文。
+
+每章必须附“公开课视频巩固”小节：学校、课程代码、学期、准确讲次/日期、主题、直达录像 URL、官方课程页、与本章对应的概念、建议关注的段落和观看后自测问题；优先作者或学校官方发布。只有核对了章节时间轴才给具体时间戳，不编造时长或时间码。若确无对应公开录像，或当前不能确认公开性，明确标注“未确认公开录像”，改附直接相关的讲义/论文；不以泛 AI 科普或不相关视频冒充原课。不同课程的补充录像必须明确标为跨课参考。视频若下架或访问受限，保留官方页面与同主题原始资料作为退路，不承诺永久可播放。课程发布前再次核对直达链接、学期、标题、公开访问状态与实际对应内容。
+
+### Tier I 录像导航基线（2026-12-13 核对；正式章稿逐一补齐）
+
+以下是与周次对应的首选巩固入口，不是要求一周看完多个完整讲次。CS329Z 官方课表的 Video 链接已核对；部分 YouTube 页面在本次工具访问时未能读取，不宣称已实际完整播放。CS336 官网提供官方春季 2026 播放列表，具体讲次按课表选择。Columbia 个别录像来自前序研究记录，本次未能重新打开，标记待复核。所有引用只提供链接及学习指引，不镜像未授权录像。
+
+| 周次 | 优先巩固视频 / 原始入口 | 观看重点及边界 |
+|---|---|---|
+| W1 | Stanford CS329Z Fall 2026 L1 [Foundations & Landscape](https://www.youtube.com/watch?v=DGI4vucR71w) | 复习模型、工具、环境、workflow 与 agent 的区别 |
+| W2 | Stanford CS329Z 9/28 [LLMs for Builders（官方课表直链，本次播放未确认）](https://www.youtube.com/watch?v=Vr1NzH8bT44)；Stanford CS336 Spring 2026 [官方录像列表](https://www.youtube.com/playlist?list=PLoROMvodv4rMqXOcazWaTUHhq-yembLCV) L1、L3、L10 | 先模型原理，再推理与缓存；可分次观看。Harvard CS2680 serving 主题暂以官方讲义巩固 |
+| W3 | Stanford CS329Z L4 [Tool Use & Function Calling](https://www.youtube.com/watch?v=s0S38lz6O7M)、L6 [Agent Design Patterns & Scaffolds](https://www.youtube.com/watch?v=JC_pLC5EX_w)；CMU 11-768 L2 [Tool Use](https://www.youtube.com/watch?v=jXChFB4JSyw) | 主循环、提案、观察与工具协议；同主题只选一讲重点看，另作补充 |
+| W4 | CMU 11-768 L3 [Long Context Modeling for Agents](https://www.youtube.com/watch?v=AiwCCvFW1uE)；Stanford CS329Z L7 [Agent Memory Architectures](https://www.youtube.com/watch?v=qh5tP6PBZ6U) | 工作集、压缩、记忆与技能；CS224V 11/16 讲义作为原始证据补充 |
+| W5 | Stanford CS329Z L4 [Tool Use](https://www.youtube.com/watch?v=s0S38lz6O7M)（若 W3 已看，仅回看相关主题）；Columbia W4995 L5 [Tool design（待复核播放）](https://www.youtube.com/watch?v=D89YbeIY5kQ) | 工具契约和渐进式加载。可信检索、证据定位另读 CS224V 10/19、11/11 讲义 |
+| W6 | Stanford CS336 [官方录像列表](https://www.youtube.com/playlist?list=PLoROMvodv4rMqXOcazWaTUHhq-yembLCV) L4、L15、L16；Stanford CS329Z L9 [Optimizing AI Agents](https://www.youtube.com/watch?v=e_m99aR7_3Q) | Attention/MoE、SFT/RLHF/RLVR 与 prompt/harness/权重优化边界；Berkeley L13/L14 用 PDF |
+| W7 | Stanford CS329Z 11/18 [Agent Safety & Guardrails（官方课表直链，本次播放未确认）](https://www.youtube.com/watch?v=svGRZtwuUs4)；Columbia W4995 L7 [Multi-Agent Harness（待复核播放）](https://www.youtube.com/watch?v=HuQ0_GMpepY) | 权限、沙箱、委托；不能用通用安全讲座替代本课程可信执行契约 |
+| W8 | 未确认 CS224V 对应公开录像；[官方课表与讲义](https://web.stanford.edu/class/cs224v/schedule.html)：10/5、10/12、11/4、11/11 | 直接阅读 SatIR/VERDICT、Genie Worksheet、SLIDERS 与本章反事实/双时间内容对应的原始材料 |
+| W9 | Columbia W4995 L5 [工具契约（待复核播放）](https://www.youtube.com/watch?v=D89YbeIY5kQ) 作为相关巩固；[CS224V 11/4 原始讲义入口](https://web.stanford.edu/class/cs224v/schedule.html) | 幂等与规则分离；本章 SQLite/CAS、对账、冲突域属于原创综合教学，尚未确认完全对应的原课录像 |
+| W10 | Stanford CS329Z L12 [Evaluation Fundamentals & Benchmark Design](https://www.youtube.com/watch?v=_iVIugwpiUI) | 独立评价、任务契约、基准设计与复用；CMU A2 用原作业说明 |
+| W11 | Stanford CS329Z L13 [LLM-as-Judge & Evaluation Infrastructure](https://www.youtube.com/watch?v=J61-q-mk9y0)；Princeton COS597C W3–W5 [官方阅读清单](https://princeton-nlp.github.io/ai-agents/)（未确认录像） | 裁判偏差、重复运行、对抗与研究设计；不在考核中要求记忆授课细节 |
+
+### Tier II / III 录像导航原则
+
+II-A 优先 CS336 L2/L4/L10 的官方录像，配 Harvard CS2680 和 Berkeley 春季 serving 讲义；II-B 优先 CS336 L4/L15/L16、CS329Z L9、CMU 官方相应录播（按课表核对）。II-C 优先 CS224V 对应公开讲义和原论文，若存在完全对应的公开讲座再添加；II-D 优先 CS329Z L12/L13、CMU 与 Columbia 的相关公开录像（逐节复核），Princeton 用阅读清单与论文。Tier III 每个研究专题提供直接对应的高校研讨课/作者公开报告（存在且核验时），不存在则明确无对应公开录像，不凑数量。
+
+**学习时间口径修订**：88h 是 Tier I 原理正文、精选阅读、必修实验、评估与缓冲的建议预算。可在原有 3h 理论时间内选择相关录像片段；用户希望在正文之后再完整观看的额外录像，另列“巩固观看时间”，不把完整公开课观看强行塞入 88h，也不隐藏其额外工时。课程后续应给出经核对的每章录像时长或建议片段时长，并分别汇总核心学习与巩固观看时间；目前未逐个核查播放时长，不提供虚假的精确总计。
+
+
 ## 10. 评审与发布门槛
 
-本 rc1 供 Gemini 审阅。必须核对：三层完整性、LO/P/逐周/实验一致性、Tier I 是否实际可离线执行且不稀释原理、II/III 与首期实施范围的边界、来源及公开/许可声明、与 ARCHITECTURE.md 的 T/H ID 对应。学习工时和 Tier II 时间区间、考核评分阈值是主笔提出的可调整方案；人类未确认为硬约束。若评审发现阻塞项，主笔在 gpt 修订并再审；仅在人类明确放行之后直接写入 main，不合并分支。
+本 rc1 供 Gemini 审阅。必须核对：三层完整性、LO/P/逐周/实验一致性、Tier I 是否实际可离线执行且不稀释原理、II/III 与首期实施范围的边界、来源及公开/许可声明、逐章对应公开录像巩固入口及观看时间口径（§9.1）、与 ARCHITECTURE.md 的 T/H ID 对应。学习工时和 Tier II 时间区间、考核评分阈值是主笔提出的可调整方案；人类未确认为硬约束。若评审发现阻塞项，主笔在 gpt 修订并再审；仅在人类明确放行之后直接写入 main，不合并分支。
